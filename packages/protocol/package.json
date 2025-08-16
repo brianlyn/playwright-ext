@@ -1,0 +1,22 @@
+{
+  "name": "@brian-lyn/playwright-protocol",
+  "version": "1.55.0-next.3",
+  "description": "Protocol types and definitions for Playwright browser automation",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brianlyn/playwright-ext.git"
+  },
+  "homepage": "https://playwright.dev",
+  "engines": {
+    "node": ">=18"
+  },
+  "author": {
+    "name": "Microsoft Corporation"
+  },
+  "license": "Apache-2.0",
+  "exports": {
+    "./channels": "./src/channels.d.ts"
+  },
+  "main": "src/channels.d.ts",
+  "types": "src/channels.d.ts"
+}
